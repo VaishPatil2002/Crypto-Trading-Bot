@@ -1,0 +1,6 @@
+2025-10-01 23:11:02,720 - INFO - Initialized Binance Client
+2025-10-01 23:12:08,666 - INFO - Placing limit BUY order for 2.0 111000 at 3500.0
+2025-10-01 23:12:09,538 - ERROR - Error placing order: APIError(code=-1121): Invalid symbol.
+2025-10-01 23:17:39,548 - INFO - Successfully initialized Binance Client
+2025-10-01 23:17:58,721 - INFO - Attempting to place market SELL order: 3.0 0000555 at price None
+2025-10-01 23:17:59,326 - ERROR - Failed to place order: APIError(code=-1121): Invalid symbol.
